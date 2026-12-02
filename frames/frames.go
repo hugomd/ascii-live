@@ -50,6 +50,7 @@ var FrameMap = map[string]FrameType{
 	"donut":           Donut,
 	"dvd":             Dvd,
 	"forrest":         Forrest,
+        "kurdistan": Kurdistan,
 	"hes":             HES,
 	"knot":            TorusKnot,
 	"nyan":            Nyan,
