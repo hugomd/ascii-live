@@ -142,4 +142,5 @@ var FrameMap = map[string]FrameType{
 	"gyro":            Gyro,
 	"Portrait":        Portrait,
 	"dark-knight":     DarkKnight,
+	"vijay":           Vijay,
 }
