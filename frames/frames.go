@@ -144,4 +144,5 @@ var FrameMap = map[string]FrameType{
 	"dark-knight":     DarkKnight,
 	"vijay":           Vijay,
 	"nakshatra":       Nakshatra,
+	"ghostface":       Ghostface,
 }
