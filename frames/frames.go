@@ -146,4 +146,5 @@ var FrameMap = map[string]FrameType{
 	"nakshatra":       Nakshatra,
 	"ghostface":       Ghostface,
 	"mr-bean":         MrBean,
+	"duck-race":       DuckRace,
 }
