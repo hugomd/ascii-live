@@ -39,7 +39,7 @@ func DefaultFrameType(frames []string) FrameType {
 }
 
 var FrameMap = map[string]FrameType{
-	"airplane":        Airplane,
+    "airplane":        Airplane,
 	"globe":           Globe,
 	"batman":          Batman,
 	"batman-running":  BNR,
@@ -52,6 +52,7 @@ var FrameMap = map[string]FrameType{
 	"forrest":         Forrest,
 	"hes":             HES,
 	"knot":            TorusKnot,
+	"memonz":          DefaultFrameType(Memonz),
 	"nyan":            Nyan,
 	"parrot":          Parrot,
 	"rick":            Rick,
