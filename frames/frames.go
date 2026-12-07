@@ -52,6 +52,7 @@ var FrameMap = map[string]FrameType{
 	"forrest":         Forrest,
 	"hes":             HES,
 	"knot":            TorusKnot,
+	"memonz":          DefaultFrameType(Memonz),
 	"nyan":            Nyan,
 	"parrot":          Parrot,
 	"rick":            Rick,
