@@ -150,4 +150,5 @@ var FrameMap = map[string]FrameType{
 	"duck-race":       DuckRace,
 	"kurdistan":       Kurdistan,
 	"neonrift":        NeonRift,
+        "67":              SixtySeven,
 }
