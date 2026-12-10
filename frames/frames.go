@@ -153,4 +153,5 @@ var FrameMap = map[string]FrameType{
         "67":              SixtySeven,
         "coffee":          Coffee,
         "winupdate":       WinUpdate,
+        "vietnam":         Vietnam,
 }
