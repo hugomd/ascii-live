@@ -151,4 +151,5 @@ var FrameMap = map[string]FrameType{
 	"kurdistan":       Kurdistan,
 	"neonrift":        NeonRift,
         "67":              SixtySeven,
+        "coffee":          Coffee,
 }
