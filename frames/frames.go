@@ -152,4 +152,5 @@ var FrameMap = map[string]FrameType{
 	"neonrift":        NeonRift,
         "67":              SixtySeven,
         "coffee":          Coffee,
+        "winupdate":       WinUpdate,
 }
