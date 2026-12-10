@@ -2,8 +2,9 @@ package frames
 
 var Vietnam = DefaultFrameType(vietnamFrames)
 
-var vietnamFrames = []string{
-`
+var vietnamFrames = func() []string {
+	rawFrames := []string{
+		`
    ||====================================
    ||                /\                  
    ||               /  \                 
@@ -18,7 +19,7 @@ var vietnamFrames = []string{
    ||
    ||
 `,
-`
+		`
    ||~~~~~~==============================
    ||      ~~~~~~    /\                  
    ||               /  \    ~~~~~~       
@@ -33,7 +34,7 @@ var vietnamFrames = []string{
    ||
    ||
 `,
-`
+		`
    ||============~~~~~~==================
    ||                /\~~~~~~            
    ||               /  \                 
@@ -48,7 +49,7 @@ var vietnamFrames = []string{
    ||
    ||
 `,
-`
+		`
    ||==================~~~~~~============
    ||                /\      ~~~~~~      
    ||               /  \                 
@@ -63,4 +64,14 @@ var vietnamFrames = []string{
    ||
    ||
 `,
-}
+	}
+
+	var f []string
+	repeat := 3 // Chậm gấp 3 lần (đổi thành 4 hoặc 5 nếu muốn chậm hơn nữa)
+	for _, frame := range rawFrames {
+		for i := 0; i < repeat; i++ {
+			f = append(f, frame)
+		}
+	}
+	return f
+}()
