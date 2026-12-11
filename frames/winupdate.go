@@ -15,7 +15,7 @@ var winUpdateFrames = func() []string {
 	makeWindow := func(bar string, pct string) string {
 		return "\n" +
 			"  +--------------------------------------------------+\n" +
-			"  |  Windows Update                           [ _ ][X] |\n" +
+			"  |  Windows Update                       [ - ][ X ] |\n" +
 			"  +--------------------------------------------------+\n" +
 			"  |                                                  |\n" +
 			"  |   Updating Windows...                            |\n" +
@@ -56,7 +56,7 @@ var winUpdateFrames = func() []string {
 	blackScreen := "\n\n\n\n\n\n\n\n\n\n\n\n"
 	f = append(f, repeat(blackScreen, 20)...)
 
-	// Hiện Fixing disk, please wait... 2 giây (20 frames)
+	// Hiện Fixing disk, please wait... 5 giây (50 frames)
 	fixingScreen := "\n" +
 		"                                                      \n" +
 		"                                                      \n" +
@@ -69,7 +69,7 @@ var winUpdateFrames = func() []string {
 		"                                                      \n" +
 		"                                                      \n" +
 		"                                                      \n"
-	f = append(f, repeat(fixingScreen, 20)...)
+	f = append(f, repeat(fixingScreen, 50)...)
 
 	return f
 }()
