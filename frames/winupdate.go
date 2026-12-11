@@ -15,7 +15,7 @@ var winUpdateFrames = func() []string {
 	makeWindow := func(bar string, pct string) string {
 		return "\n" +
 			"  +--------------------------------------------------+\n" +
-			"  |  Windows Update                       [ - ][ X ] |\n" +
+			"  |  Windows Update                                  |\n" +
 			"  +--------------------------------------------------+\n" +
 			"  |                                                  |\n" +
 			"  |   Updating Windows...                            |\n" +
