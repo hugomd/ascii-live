@@ -45,6 +45,7 @@ func main() {
 	for frame := 0; ; frame++ {
 		draw(frame, sand, rng)
 		time.Sleep(80 * time.Millisecond)
+
 		for i := range sand {
 			sand[i].x += sand[i].speed
 			sand[i].y += math.Sin(float64(frame+i)*0.09) * 0.08
@@ -146,7 +147,7 @@ func draw(frame int, sand []particle, rng *rand.Rand) {
 	// Render with ANSI colors.
 	fmt.Print("\033[H\033[2J")
 	for y, row := range screen {
-		for x, ch := range row {
+		for _, ch := range row {
 			switch {
 			case ch == 'O':
 				fmt.Print("\033[38;5;221m")
