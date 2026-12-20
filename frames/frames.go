@@ -70,7 +70,7 @@ var FrameMap = map[string]FrameType{
 	"pig":             Pig,
 	"bodypack":        Bodypack,
 	"floss":           Floss,
-	"cat":             Cat...added by tmyach,
+	"basil":           Basil,
 	"ring":            Ring,
 	"fourtwo":         FourTwo,
 	"Furry":           Furry,
