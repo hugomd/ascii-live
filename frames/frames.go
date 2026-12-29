@@ -49,6 +49,7 @@ var FrameMap = map[string]FrameType{
 	"coin":            Coin,
 	"donut":           Donut,
 	"dvd":             Dvd,
+	"ff7cloud":        FF7Cloud,
 	"forrest":         Forrest,
 	"hes":             HES,
 	"knot":            TorusKnot,
