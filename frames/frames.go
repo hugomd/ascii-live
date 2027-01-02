@@ -157,4 +157,5 @@ var FrameMap = map[string]FrameType{
 	"dune":            Dune,
 	"basil":           Basil,
 	"dancing-cat":     DancingCat,
+	"gay":			   Gay,
 }
